@@ -1,30 +1,27 @@
-Use Case Description:
-1. Hello World
-2. Add two numbers
-3. Basic operations
-4. Import Turtle Graphics and create the two lines. Also calculate angle between them
-5. Basic for loop
+In this project use all kinds of controls in python will be reviewed. Such as:
+a.	Working with for loops
+b.	Working with Tuples, Lists, Functions
+c.	Various kinds of Loops: definite and indefinite loops, using files in loops, Nested Loops
 
-Programming elements:
-Python Features, Applications, Installation, Python version, Data types, Operators, Conditional Statements
+In Class Programming:
+•	Write a program, which reads weights (lbs.) of N students into a list and convert these weights to kilograms in a separate list using:
+1) Loops and
+2) List comprehensions
+N: No of students (Read input from user)
+Ex: 	L1: [150,155, 145, 148]
+Output: [68.03, 70.3, 65.77, 67.13]
 
-Source Code:
-https://umkc.box.com/s/w3ukl1ddz1tlucwppcbjtvfzbf49j1is
+•	Write a program that returns every other char of a given string starting with first using a function named “string_alternative”
+Str = “Good evening”
+Output: Go vnn
+Note: You need to create a function named “string_alternative” for this program and call it from main function.
 
-In class programming:
-Note: Code quality (in terms of time and space complexity) is highly valued
-1. State differences between Python 2 and Python 3 version. 
-
-2. Write a python program for the following:
-    –Input the string “Python” as a list of characters from console, delete at least 2 characters, reverse the resultant           string and print it.
-Sample input:
-•python
-•Sample output:
-•ntyp
-
-     – Take two numbers from user and perform arithmetic operations on them.
-3.  Write a program that accepts a sentence and replace each occurrence of ‘python’ with ‘pythons’ without using regex
-•Sample input:
-•I love playing with python
-•Sample output:
-•I love playing with pythons
+•	Write a python program to find the wordcount in a file for each line and then print the output. Finally store the output back to the file.
+       Input: a file includes two line
+       Python Course
+       Deep Learning Course 
+       Output:
+       Python: 1
+	Course: 2
+	Deep: 1
+Learning: 1
