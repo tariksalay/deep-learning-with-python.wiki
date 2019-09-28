@@ -16,9 +16,8 @@ Data Set:
 URL: https://umkc.box.com/s/ea6wn1cidukan67t02j60nmp1ljln3kd 
 Dataset description: https://www.kaggle.com/uciml/glass/downloads/glass-classification.zip/1
 The name of target Column is Type
-In class programming:
 1. find the correlation between ‘survived’ (target column) and ‘sex’ column for the Titanic use case in class.
- Do you think we should keep this feature?
+
 
 2. Implement Naïve Bayes method using scikit-learn library
 Use dataset available in https://umkc.box.com/s/ea6wn1cidukan67t02j60nmp1ljln3kd 
