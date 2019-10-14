@@ -1,0 +1,23 @@
+This ICP discusses clustering techniques
+Clustering using KMeans and Dimension reduction using PCA
+
+Use Case Description:
+1. KMeans Clustering and PCA
+
+
+Programming elements:
+KMeans Clustering  and Data Analysis
+
+Source Code:
+https://umkc.box.com/s/pgqpapgr12wyuj63sgs3162wztpe3q77 
+
+In class programming:
+1.	Apply K means clustering in this data set provided below:
+https://umkc.box.com/s/a9lzu9qoqfkbhjwk5nz9m6dyybhl1wqy 
+•	Remove any null values by the mean.
+•	Use the elbow method to find a good number of clusters with the KMeans algorithm
+2.	Calculate the silhouette score for the above clustering
+3.	Try feature scaling to see if it willl improve the Silhouette score
+4.	Apply PCA on the same dataset.
+
+Data Description can be found in https://umkc.box.com/s/okcxw829g3m5efkljbtwpoft23bmvvnw 
