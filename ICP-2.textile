@@ -3,7 +3,6 @@ a.	Working with for loops
 b.	Working with Tuples, Lists, Functions
 c.	Various kinds of Loops: definite and indefinite loops, using files in loops, Nested Loops
 
-In Class Programming:
 •	Write a program, which reads weights (lbs.) of N students into a list and convert these weights to kilograms in a separate list using:
 1) Loops and
 2) List comprehensions
