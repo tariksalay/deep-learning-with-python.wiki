@@ -1,14 +1,3 @@
-Use Case Description:
-1. Inheritance (Bank Account)
-2. Multiple Inheritance (Clock and Calendar)
-3. numpy
-4. web scraping
-
-Programming elements:
-Object Oriented concepts (classes, constructors, inheritance etc.)
-
-
-In class programming:
 1. Create a class Employee and then do the following
 a. Create a data member to count the number of Employees
 b. Create a constructor to initialize name, family, salary, department
