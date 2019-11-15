@@ -1,6 +1,6 @@
 # **i) Introduction**<br/>
 
-This is the first lab assignment by Tuyen Vu and Tarik Salay. (In class IDs are 7 and 6)
+by Tuyen Vu and Tarik Salay
 Lab's repository [can be found here](https://github.com/tariksalay/deep-learning-with-python/tree/master/LAB-1)
 First 10 minutes of the video recording [can be found here](https://vimeo.com/366376750), and the second part [can be found here](https://vimeo.com/366376762)
 OR a short video [can be found here](https://vimeo.com/366387830)
