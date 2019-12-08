@@ -78,11 +78,7 @@ https://www.kaggle.com/c/sentiment-analysis-on-movie-reviews/data
 
 **Task6**
 
-![]()
-![]()
-![]()
-![]()
-
+Unfortunately, we got the same accuracy for this task with Task #4.
 
 
 **Task7**
