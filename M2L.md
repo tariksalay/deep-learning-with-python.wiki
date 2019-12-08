@@ -92,8 +92,9 @@ We got the same accuracy for this task with Task #4.
 # **v) Datasets**<br/>
 Kaggle has been really helpful to us throughout this project. Datasets could be found at:
 
-[Dataset1](https://www.kaggle.com/abineshkumark/carsdata)
-[Dataset2](https://www.kaggle.com/fivethirtyeight/fivethirtyeight-candy-power-ranking-dataset/version/101)
+[Dataset1](https://www.kaggle.com/shivam2503/diamonds/data#)
+[Dataset2](https://www.kaggle.com/zhaoyingzhu/heartcsv)
+[Dataset2](https://www.kaggle.com/slothkong/10-monkey-species)
 
 
 # **vi) Parameters**<br/>
