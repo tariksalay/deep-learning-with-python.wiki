@@ -1,8 +1,8 @@
 # **i) Introduction**<br/>
 
 by Tuyen Vu and Tarik Salay
-Lab's repository [can be found here](https://github.com/tariksalay/deep-learning-with-python/tree/master/LAB-1)
-Brief video [can be found here](https://vimeo.com/366387830)
+Lab's repository [can be found here](https://github.com/tariksalay/deep-learning-with-python/tree/master/LAB-2)
+Brief video [can be found here](https://vimeo.com/378172282)
 
 # **ii) Objectives**<br/>
 
@@ -50,41 +50,42 @@ https://www.kaggle.com/c/sentiment-analysis-on-movie-reviews/data
 # **iv) Workflow**<br/>
 
 **Task1**
-![]()
-![]()
-
+![](https://github.com/tariksalay/deep-learning-with-python/blob/master/LAB-2/Documentation/q1.1.JPG)
+![](https://github.com/tariksalay/deep-learning-with-python/blob/master/LAB-2/Documentation/q1.2.JPG)
+![](https://github.com/tariksalay/deep-learning-with-python/blob/master/LAB-2/Documentation/q1.3.JPG)
 
 **Task2**
-![]()
-![]()
-
+![](https://github.com/tariksalay/deep-learning-with-python/blob/master/LAB-2/Documentation/q2.1.JPG)
+![](https://github.com/tariksalay/deep-learning-with-python/blob/master/LAB-2/Documentation/q2.2.JPG)
+![](https://github.com/tariksalay/deep-learning-with-python/blob/master/LAB-2/Documentation/q2.3.JPG)
 
 **Task3**
-
-![]()
-![]()
-
+![](https://github.com/tariksalay/deep-learning-with-python/blob/master/LAB-2/Documentation/q3.JPG)
+![](https://github.com/tariksalay/deep-learning-with-python/blob/master/LAB-2/Documentation/q3.1.JPG)
+![](https://github.com/tariksalay/deep-learning-with-python/blob/master/LAB-2/Documentation/q3.2.png)
 
 **Task4**
-![]()
-![]()
+![](https://github.com/tariksalay/deep-learning-with-python/blob/master/LAB-2/Documentation/q4.JPG)
+![](https://github.com/tariksalay/deep-learning-with-python/blob/master/LAB-2/Documentation/q4.1.JPG)
+![](https://github.com/tariksalay/deep-learning-with-python/blob/master/LAB-2/Documentation/q4.2.JPG)
 
 **Task5**
 
-![]()
-![]()
-![]()
-![]()
+![](https://github.com/tariksalay/deep-learning-with-python/blob/master/LAB-2/Documentation/q5.JPG)
+![](https://github.com/tariksalay/deep-learning-with-python/blob/master/LAB-2/Documentation/q5.23.JPG)
+
 
 **Task6**
 
-Unfortunately, we got the same accuracy for this task with Task #4.
+We got the same accuracy for this task with Task #4.
 
 
 **Task7**
 
-![]()
-![]()
+![](https://github.com/tariksalay/deep-learning-with-python/blob/master/LAB-2/Documentation/q7.JPG)
+![](https://github.com/tariksalay/deep-learning-with-python/blob/master/LAB-2/Documentation/q7.2.JPG)
+![](https://github.com/tariksalay/deep-learning-with-python/blob/master/LAB-2/Documentation/q7.3.png)
+![](https://github.com/tariksalay/deep-learning-with-python/blob/master/LAB-2/Documentation/q7.4.png)
 
 
 
