@@ -94,11 +94,11 @@ Kaggle has been really helpful to us throughout this project. Datasets could be 
 
 [Dataset1](https://www.kaggle.com/shivam2503/diamonds/data#)
 [Dataset2](https://www.kaggle.com/zhaoyingzhu/heartcsv)
-[Dataset2](https://www.kaggle.com/slothkong/10-monkey-species)
+[Dataset3](https://www.kaggle.com/slothkong/10-monkey-species)
 
 
 # **vi) Parameters**<br/>
-
+None
 
 # **vii) Evaluation & Conclusion**<br/>
-
+While at some examples adding more epochs helped to increase the accuracy, some of them didn't, as adding more layers. We had some issues with ML libraries and their compatibility with each other, final versions used in this project are Keras 2.2.5 and Tensorflow 1.10, but at some tasks I needed to change it again. This lab is a good exercise for anyone to have a better understanding with especially Keras library.
