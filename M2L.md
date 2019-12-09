@@ -79,7 +79,7 @@ Code has run and we forgot to save the model, and when we tried to run it again 
 
 **Task6**
 
-We got the same accuracy for this task with Task #4.
+LSTM performed better than CNN but since it frozen at the second time we cannot provide the exact number.
 
 
 **Task7**
