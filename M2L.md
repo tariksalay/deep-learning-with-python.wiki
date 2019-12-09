@@ -2,7 +2,7 @@
 
 by Tuyen Vu and Tarik Salay
 Lab's repository [can be found here](https://github.com/tariksalay/deep-learning-with-python/tree/master/LAB-2)
-Brief video [can be found here](https://vimeo.com/378172282)
+and the brief video [can be found here](https://vimeo.com/378172282)
 
 # **ii) Objectives**<br/>
 
