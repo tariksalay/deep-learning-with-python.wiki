@@ -71,6 +71,8 @@ https://www.kaggle.com/c/sentiment-analysis-on-movie-reviews/data
 
 **Task5**
 
+Code has run and we forgot to save the model, and when we tried to run it again it took so long to run and computer froze
+
 ![](https://github.com/tariksalay/deep-learning-with-python/blob/master/LAB-2/Documentation/q5.JPG)
 ![](https://github.com/tariksalay/deep-learning-with-python/blob/master/LAB-2/Documentation/q5.23.JPG)
 
