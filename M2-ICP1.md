@@ -1,5 +1,4 @@
-Lesson Overview:
-In this lesson, we are going to have an introduction to Deep Learning programming on Keras. Before to that, we will introduce some of the applications of the Deep Learning in the area of vision and NLP.
+to have an introduction to Deep Learning programming on Keras. Before to that, we will introduce some of the applications of the Deep Learning in the area of vision and NLP.
 
 Use Case Description:
 Predicting the diabetes disease
@@ -21,7 +20,5 @@ a.	Add more Dense layers to the existing code and check how the accuracy changes
 from sklearn.preprocessing import StandardScaler
 
 sc = StandardScaler()
-
-
 
 Breast Cancer dataset is designated to predict if a patient has Malignant (M) or Benign = B cancer
